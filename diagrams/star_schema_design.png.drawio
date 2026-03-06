@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Page-1" id="N5zLDRKm0wd5fh_pRXai">
+    <mxGraphModel dx="1281" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-85" edge="1" parent="1" source="RB1wQxmPeEnnb-lnsgnQ-80" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="RB1wQxmPeEnnb-lnsgnQ-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="fact_orders&lt;div&gt;--------------&lt;/div&gt;&lt;div&gt;order_id(PK)&lt;/div&gt;&lt;div&gt;customer_id (FK)&lt;/div&gt;&lt;div&gt;product_id (FK)&lt;/div&gt;&lt;div&gt;order_date (FK)&lt;/div&gt;&lt;div&gt;quantity&lt;/div&gt;&lt;div&gt;price&lt;/div&gt;&lt;div&gt;total_sales&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="320" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-87" edge="1" parent="1" source="RB1wQxmPeEnnb-lnsgnQ-81" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="RB1wQxmPeEnnb-lnsgnQ-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="dim_customer&lt;br&gt;------------&lt;br&gt;customer_id (PK)&lt;br&gt;customer_name&lt;br&gt;customer_email&lt;br&gt;customer_city&lt;br&gt;customer_country" vertex="1">
+          <mxGeometry height="110" width="120" x="335" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-86" edge="1" parent="1" source="RB1wQxmPeEnnb-lnsgnQ-82" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="RB1wQxmPeEnnb-lnsgnQ-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;dim_product&lt;/div&gt;&lt;div&gt;-----------&lt;/div&gt;&lt;div&gt;product_id (PK)&lt;/div&gt;&lt;div&gt;product_name&lt;/div&gt;&lt;div&gt;category&lt;/div&gt;&lt;div&gt;price&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="120" x="100" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="RB1wQxmPeEnnb-lnsgnQ-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;dim_date&lt;/div&gt;&lt;div&gt;--------&lt;/div&gt;&lt;div&gt;order_date (PK)&lt;/div&gt;&lt;div&gt;year&lt;/div&gt;&lt;div&gt;month&lt;/div&gt;&lt;div&gt;day&lt;/div&gt;&lt;div&gt;quarter&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="130" x="570" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
